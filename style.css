@@ -1,0 +1,26 @@
+body{
+    font: Arial,sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+.cell{
+    height: 60px;
+    width: 60px;
+    background-color: #eee;
+    border: 1px solid #ccc;
+}
+.koko{
+    background-color: brown;
+}
+.fruit{
+    background-color: yellow;
+}
+#game-board{
+    display: grid;
+    gap: 2px;
+    margin: 20px auto;
+    width: fit-content;
+}
+#controls{
+    margin-bottom: 10px;
+}
